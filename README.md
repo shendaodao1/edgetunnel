@@ -1,14 +1,14 @@
 # 🚀 edgetunnel
 这是一个基于 CF Worker 平台的脚本，在原版的基础上修改了显示 VLESS 配置信息转换为订阅内容。使用该脚本，你可以方便地将 VLESS 配置信息使用在线配置转换到 Clash 或 Singbox 等工具中。
 
-- **edgetunnel 最新教程**：https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip ***必看内容!必看内容!必看内容!!!***
-- **报错 Error 1101 详解**：https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
+- **edgetunnel 最新教程**：https://shendaodao1.github.io ***必看内容!必看内容!必看内容!!!***
+- **报错 Error 1101 详解**：https://shendaodao1.github.io
 
-- Telegram交流群：[@CMLiussss](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+- Telegram交流群：[@CMLiussss](https://shendaodao1.github.io)
 
 ## ⚠️ 免责声明
 
-本免责声明适用于 GitHub 上的 “edgetunnel” 项目（以下简称“本项目”），项目链接为：https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip 。
+本免责声明适用于 GitHub 上的 “edgetunnel” 项目（以下简称“本项目”），项目链接为：https://shendaodao1.github.io 。
 
 ### 用途
 本项目仅供教育、研究和安全测试目的而设计和开发。旨在为安全研究人员、学术界人士及技术爱好者提供一个探索和实践网络通信技术的工具。
@@ -29,74 +29,74 @@
 
 ## 🔥 风险提示
 - 通过提交虚假的节点配置给订阅服务，避免节点配置信息泄露。
-- 另外，您也可以选择自行部署 [WorkerVless2sub 订阅生成服务](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)，这样既可以利用订阅生成器的便利。
+- 另外，您也可以选择自行部署 [WorkerVless2sub 订阅生成服务](https://shendaodao1.github.io)，这样既可以利用订阅生成器的便利。
    
 ## 💡 如何使用?
-### ⚙️ Workers 部署方法 [视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+### ⚙️ Workers 部署方法 [视频教程](https://shendaodao1.github.io)
 
 <details>
 <summary><code><strong>「 Workers 部署文字教程 」</strong></code></summary>
 
 1. 部署 CF Worker：
    - 在 CF Worker 控制台中创建一个新的 Worker。
-   - 将 [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 的内容粘贴到 Worker 编辑器中。
+   - 将 [https://shendaodao1.github.io](https://shendaodao1.github.io) 的内容粘贴到 Worker 编辑器中。
    - 将第 4 行 `userID` 修改成你自己的 **UUID** 。
 
 2. 访问订阅内容：
    - 访问 `https://[YOUR-WORKERS-URL]/[UUID]` 即可获取订阅内容。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` 就是你的通用自适应订阅地址。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` Base64订阅格式，适用PassWall,SSR+等。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` Clash订阅格式，适用OpenClash等。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` singbox订阅格式，适用singbox等。
+   - 例如 `https://shendaodao1.github.io` 就是你的通用自适应订阅地址。
+   - 例如 `https://shendaodao1.github.io` Base64订阅格式，适用PassWall,SSR+等。
+   - 例如 `https://shendaodao1.github.io` Clash订阅格式，适用OpenClash等。
+   - 例如 `https://shendaodao1.github.io` singbox订阅格式，适用singbox等。
 
 3. 给 workers绑定 自定义域： 
    - 在 workers控制台的 `触发器`选项卡，下方点击 `添加自定义域`。
-   - 填入你已转入 CF 域名解析服务的次级域名，例如:`https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`后 点击`添加自定义域`，等待证书生效即可。
+   - 填入你已转入 CF 域名解析服务的次级域名，例如:`https://shendaodao1.github.io`后 点击`添加自定义域`，等待证书生效即可。
    - **如果你是小白，你现在可以直接起飞，不用再往下看了！！！**
 
 4. 使用自己的`优选域名`/`优选IP`的订阅内容：
-   - 如果你想使用自己的优选域名或者是自己的优选IP，可以参考 [WorkerVless2sub GitHub 仓库](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 中的部署说明自行搭建。
-   - 打开 [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 文件，在第 12 行找到 `sub` 变量，将其修改为你部署的订阅生成器地址。例如 `let sub = 'https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip';`，注意不要带https等协议信息和符号。
-   - 注意，如果您使用了自己的订阅地址，要求订阅生成器的 `sub`域名 和 `[YOUR-WORKER-URL]`的域名 不同属一个顶级域名，否则会出现异常。您可以在 `sub` 变量赋值为 https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip 分配到的域名。
+   - 如果你想使用自己的优选域名或者是自己的优选IP，可以参考 [WorkerVless2sub GitHub 仓库](https://shendaodao1.github.io) 中的部署说明自行搭建。
+   - 打开 [https://shendaodao1.github.io](https://shendaodao1.github.io) 文件，在第 12 行找到 `sub` 变量，将其修改为你部署的订阅生成器地址。例如 `let sub = 'https://shendaodao1.github.io';`，注意不要带https等协议信息和符号。
+   - 注意，如果您使用了自己的订阅地址，要求订阅生成器的 `sub`域名 和 `[YOUR-WORKER-URL]`的域名 不同属一个顶级域名，否则会出现异常。您可以在 `sub` 变量赋值为 https://shendaodao1.github.io 分配到的域名。
 
 </details>
 
-### 🛠 Pages 上传 部署方法 **最佳推荐!!!** [视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+### 🛠 Pages 上传 部署方法 **最佳推荐!!!** [视频教程](https://shendaodao1.github.io)
 
 <details>
 <summary><code><strong>「 Pages 上传文件部署文字教程 」</strong></code></summary>
 
 1. 部署 CF Pages：
-   - 下载 [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 文件，并点上 Star !!!
-   - 在 CF Pages 控制台中选择 `上传资产`后，为你的项目取名后点击 `创建项目`，然后上传你下载好的 [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 文件后点击 `部署站点`。
+   - 下载 [https://shendaodao1.github.io](https://shendaodao1.github.io) 文件，并点上 Star !!!
+   - 在 CF Pages 控制台中选择 `上传资产`后，为你的项目取名后点击 `创建项目`，然后上传你下载好的 [https://shendaodao1.github.io](https://shendaodao1.github.io) 文件后点击 `部署站点`。
    - 部署完成后点击 `继续处理站点` 后，选择 `设置` > `环境变量` > **制作**为生产环境定义变量 > `添加变量`。
      变量名称填写**UUID**，值则为你的UUID，后点击 `保存`即可。
-   - 返回 `部署` 选项卡，在右下角点击 `创建新部署` 后，重新上传 [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 文件后点击 `保存并部署` 即可。
+   - 返回 `部署` 选项卡，在右下角点击 `创建新部署` 后，重新上传 [https://shendaodao1.github.io](https://shendaodao1.github.io) 文件后点击 `保存并部署` 即可。
 
 2. 访问订阅内容：
    - 访问 `https://[YOUR-PAGES-URL]/[YOUR-UUID]` 即可获取订阅内容。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` 就是你的通用自适应订阅地址。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` Base64订阅格式，适用PassWall,SSR+等。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` Clash订阅格式，适用OpenClash等。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` singbox订阅格式，适用singbox等。
+   - 例如 `https://shendaodao1.github.io` 就是你的通用自适应订阅地址。
+   - 例如 `https://shendaodao1.github.io` Base64订阅格式，适用PassWall,SSR+等。
+   - 例如 `https://shendaodao1.github.io` Clash订阅格式，适用OpenClash等。
+   - 例如 `https://shendaodao1.github.io` singbox订阅格式，适用singbox等。
    
-3. 给 Pages绑定 CNAME自定义域：[视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+3. 给 Pages绑定 CNAME自定义域：[视频教程](https://shendaodao1.github.io)
    - 在 Pages控制台的 `自定义域`选项卡，下方点击 `设置自定义域`。
    - 填入你的自定义次级域名，注意不要使用你的根域名，例如：
-     您分配到的域名是 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`，则添加自定义域填入 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`即可；
-   - 按照 CF 的要求将返回你的域名DNS服务商，添加 该自定义域 `lizi`的 CNAME记录 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` 后，点击 `激活域`即可。
+     您分配到的域名是 `https://shendaodao1.github.io`，则添加自定义域填入 `https://shendaodao1.github.io`即可；
+   - 按照 CF 的要求将返回你的域名DNS服务商，添加 该自定义域 `lizi`的 CNAME记录 `https://shendaodao1.github.io` 后，点击 `激活域`即可。
    - **如果你是小白，那么你的 pages 绑定`自定义域`之后即可直接起飞，不用再往下看了！！！**
    
 4. 使用自己的`优选域名`/`优选IP`的订阅内容：
-   - 如果你想使用自己的优选域名或者是自己的优选IP，可以参考 [WorkerVless2sub GitHub 仓库](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 中的部署说明自行搭建。
+   - 如果你想使用自己的优选域名或者是自己的优选IP，可以参考 [WorkerVless2sub GitHub 仓库](https://shendaodao1.github.io) 中的部署说明自行搭建。
    - 在 Pages控制台的 `设置`选项卡，选择 `环境变量`> `制作`> `编辑变量`> `添加变量`；
-   - 变量名设置为`SUB`，对应的值为你部署的订阅生成器地址。例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`，后点击 **保存**。
+   - 变量名设置为`SUB`，对应的值为你部署的订阅生成器地址。例如 `https://shendaodao1.github.io`，后点击 **保存**。
    - 之后在 Pages控制台的 `部署`选项卡，选择 `所有部署`> `最新部署最右的 ...`> `重试部署`，即可。
-   - 注意，如果您使用了自己的订阅地址，要求订阅生成器的 `SUB`域名 和 `[YOUR-PAGES-URL]`的域名 不同属一个顶级域名，否则会出现异常。您可以在 `SUB` 变量赋值为 https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip 分配到的域名。
+   - 注意，如果您使用了自己的订阅地址，要求订阅生成器的 `SUB`域名 和 `[YOUR-PAGES-URL]`的域名 不同属一个顶级域名，否则会出现异常。您可以在 `SUB` 变量赋值为 https://shendaodao1.github.io 分配到的域名。
 
 </details>
 
-### 🛠 Pages GitHub 部署方法 [视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+### 🛠 Pages GitHub 部署方法 [视频教程](https://shendaodao1.github.io)
 
 <details>
 <summary><code><strong>「 Pages GitHub 部署文字教程 」</strong></code></summary>
@@ -109,24 +109,24 @@
 
 2. 访问订阅内容：
    - 访问 `https://[YOUR-PAGES-URL]/[YOUR-UUID]` 即可获取订阅内容。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` 就是你的通用自适应订阅地址。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` Base64订阅格式，适用PassWall,SSR+等。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` Clash订阅格式，适用OpenClash等。
-   - 例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` singbox订阅格式，适用singbox等。
+   - 例如 `https://shendaodao1.github.io` 就是你的通用自适应订阅地址。
+   - 例如 `https://shendaodao1.github.io` Base64订阅格式，适用PassWall,SSR+等。
+   - 例如 `https://shendaodao1.github.io` Clash订阅格式，适用OpenClash等。
+   - 例如 `https://shendaodao1.github.io` singbox订阅格式，适用singbox等。
 
-3. 给 Pages绑定 CNAME自定义域：[视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+3. 给 Pages绑定 CNAME自定义域：[视频教程](https://shendaodao1.github.io)
    - 在 Pages控制台的 `自定义域`选项卡，下方点击 `设置自定义域`。
    - 填入你的自定义次级域名，注意不要使用你的根域名，例如：
-     您分配到的域名是 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`，则添加自定义域填入 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`即可；
-   - 按照 CF 的要求将返回你的域名DNS服务商，添加 该自定义域 `lizi`的 CNAME记录 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` 后，点击 `激活域`即可。
+     您分配到的域名是 `https://shendaodao1.github.io`，则添加自定义域填入 `https://shendaodao1.github.io`即可；
+   - 按照 CF 的要求将返回你的域名DNS服务商，添加 该自定义域 `lizi`的 CNAME记录 `https://shendaodao1.github.io` 后，点击 `激活域`即可。
    - **如果你是小白，那么你的 pages 绑定`自定义域`之后即可直接起飞，不用再往下看了！！！**
 
 4. 使用自己的`优选域名`/`优选IP`的订阅内容：
-   - 如果你想使用自己的优选域名或者是自己的优选IP，可以参考 [WorkerVless2sub GitHub 仓库](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) 中的部署说明自行搭建。
+   - 如果你想使用自己的优选域名或者是自己的优选IP，可以参考 [WorkerVless2sub GitHub 仓库](https://shendaodao1.github.io) 中的部署说明自行搭建。
    - 在 Pages控制台的 `设置`选项卡，选择 `环境变量`> `制作`> `编辑变量`> `添加变量`；
-   - 变量名设置为`SUB`，对应的值为你部署的订阅生成器地址。例如 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`，后点击 **保存**。
+   - 变量名设置为`SUB`，对应的值为你部署的订阅生成器地址。例如 `https://shendaodao1.github.io`，后点击 **保存**。
    - 之后在 Pages控制台的 `部署`选项卡，选择 `所有部署`> `最新部署最右的 ...`> `重试部署`，即可。
-   - 注意，如果您使用了自己的订阅地址，要求订阅生成器的 `SUB`域名 和 `[YOUR-PAGES-URL]`的域名 不同属一个顶级域名，否则会出现异常。您可以在 `SUB` 变量赋值为 https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip 分配到的域名。
+   - 注意，如果您使用了自己的订阅地址，要求订阅生成器的 `SUB`域名 和 `[YOUR-PAGES-URL]`的域名 不同属一个顶级域名，否则会出现异常。您可以在 `SUB` 变量赋值为 https://shendaodao1.github.io 分配到的域名。
 
 </details>
 
@@ -134,42 +134,42 @@
 
 | 变量名 | 示例 | 必填 | 备注 | YT |
 |--------|---------|-|-----|-----|
-| UUID | `90cd4a77-141a-43c9-991b-08263cfe9c10` |✅| 可输入任意值(非UUIDv4标准的值会自动切换成动态UUID) | [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
+| UUID | `90cd4a77-141a-43c9-991b-08263cfe9c10` |✅| 可输入任意值(非UUIDv4标准的值会自动切换成动态UUID) | [Video](https://shendaodao1.github.io) |
 | KEY | `token` |❌| 动态UUID秘钥，使用变量`KEY`的时候，将不再启用变量`UUID`|  |
 | TIME | `7` |❌| 动态UUID有效时间(默认值:`7`天)|  |
 | UPTIME | `3` |❌| 动态UUID更新时间(默认值:北京时间`3`点更新) |  |
 | SCV | `false`或`0` |❌| 是否跳过TLS证书验证(默认`true`开启跳过证书验证) |  |
-| PROXYIP | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` |❌| 备选作为访问CFCDN站点的代理节点(支持自定义ProxyIP端口, 支持多ProxyIP, ProxyIP之间使用`,`或`换行`作间隔) | [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
+| PROXYIP | `https://shendaodao1.github.io` |❌| 备选作为访问CFCDN站点的代理节点(支持自定义ProxyIP端口, 支持多ProxyIP, ProxyIP之间使用`,`或`换行`作间隔) | [Video](https://shendaodao1.github.io) |
 | HTTP  | `user:password@127.0.0.1:8080`或`127.0.0.1:8080` |❌| 优先作为访问CFCDN站点的HTTP代理(支持多HTTP代理之间使用`,`或`换行`作间隔) | |
-| SOCKS5  | `user:password@127.0.0.1:1080`或`127.0.0.1:1080` |❌| 优先作为访问CFCDN站点的SOCKS5代理(支持多socks5, socks5之间使用`,`或`换行`作间隔) | [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
-| GO2SOCKS5  | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`,`*https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`,`*https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` |❌| 设置`SOCKS5`或`HTTP`变量之后，可设置强制使用socks5访问名单(设置为`*`可作为全局代理) ||
-| NAT64 | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`或`2001:67c:2960:6464::/96` |❌| 作为PROXYIP失效后的应急兜底，自行查询[https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)的`DNS64 Server`或`NAT64 Prefix` ||
-| ADD | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip官方优选域名` |❌| 本地优选TLS域名/优选IP(支持多元素之间`,`或`换行`作间隔) ||
-| ADDAPI | [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |❌| 优选IP的API地址(支持多元素之间`,`或 换行 作间隔) ||
-| ADDNOTLS | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip官方优选域名` |❌| 本地优选noTLS域名/优选IP(支持多元素之间`,`或`换行`作间隔) ||
-| ADDNOTLSAPI | [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |❌| 优选IP的API地址(支持多元素之间`,`或 换行 作间隔) ||
-| ADDCSV | [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |❌| iptest测速结果(支持多元素, 元素之间使用`,`作间隔) ||
+| SOCKS5  | `user:password@127.0.0.1:1080`或`127.0.0.1:1080` |❌| 优先作为访问CFCDN站点的SOCKS5代理(支持多socks5, socks5之间使用`,`或`换行`作间隔) | [Video](https://shendaodao1.github.io) |
+| GO2SOCKS5  | `https://shendaodao1.github.io`,`*https://shendaodao1.github.io`,`*https://shendaodao1.github.io` |❌| 设置`SOCKS5`或`HTTP`变量之后，可设置强制使用socks5访问名单(设置为`*`可作为全局代理) ||
+| NAT64 | `https://shendaodao1.github.io`或`2001:67c:2960:6464::/96` |❌| 作为PROXYIP失效后的应急兜底，自行查询[https://shendaodao1.github.io](https://shendaodao1.github.io)的`DNS64 Server`或`NAT64 Prefix` ||
+| ADD | `https://shendaodao1.github.io官方优选域名` |❌| 本地优选TLS域名/优选IP(支持多元素之间`,`或`换行`作间隔) ||
+| ADDAPI | [https://shendaodao1.github.io](https://shendaodao1.github.io) |❌| 优选IP的API地址(支持多元素之间`,`或 换行 作间隔) ||
+| ADDNOTLS | `https://shendaodao1.github.io官方优选域名` |❌| 本地优选noTLS域名/优选IP(支持多元素之间`,`或`换行`作间隔) ||
+| ADDNOTLSAPI | [https://shendaodao1.github.io](https://shendaodao1.github.io) |❌| 优选IP的API地址(支持多元素之间`,`或 换行 作间隔) ||
+| ADDCSV | [https://shendaodao1.github.io](https://shendaodao1.github.io) |❌| iptest测速结果(支持多元素, 元素之间使用`,`作间隔) ||
 | DLS | `8` |❌| `ADDCSV`测速结果满足速度下限 ||
 | CSVREMARK | `1` |❌| CSV备注所在列偏移量 ||
 | TGTOKEN | `6894123456:XXXXXXXXXX0qExVsBPUhHDAbXXX` |❌| 发送TG通知的机器人token | 
 | TGID | `6946912345` |❌| 接收TG通知的账户数字ID | 
-| SUB | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` | ❌ | 优选订阅生成器域名 | [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
-| SUBAPI | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` |❌| clash、singbox等 订阅转换后端 | [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
-| SUBCONFIG | [https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |❌| clash、singbox等 订阅转换配置文件 | [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
+| SUB | `https://shendaodao1.github.io` | ❌ | 优选订阅生成器域名 | [Video](https://shendaodao1.github.io) |
+| SUBAPI | `https://shendaodao1.github.io` |❌| clash、singbox等 订阅转换后端 | [Video](https://shendaodao1.github.io) |
+| SUBCONFIG | [https://shendaodao1.github.io](https://shendaodao1.github.io) |❌| clash、singbox等 订阅转换配置文件 | [Video](https://shendaodao1.github.io) |
 | SUBEMOJI | `false` |❌| 订阅转换是否启用Emoji(默认`true`) | |
 | SUBNAME | `edgetunnel` |❌| 订阅名称 | |
-| RPROXYIP | `false` |❌| 设为 true 即可强制获取订阅器分配的ProxyIP(需订阅器支持)| [Video](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip) |
-| URL302 | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` |❌| 主页302跳转(支持多url, url之间使用`,`或`换行`作间隔, 小白别用) |  |
-| URL | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` |❌| 主页反代伪装(支持多url, url之间使用`,`或`换行`作间隔, 乱设容易触发反诈) |  |
+| RPROXYIP | `false` |❌| 设为 true 即可强制获取订阅器分配的ProxyIP(需订阅器支持)| [Video](https://shendaodao1.github.io) |
+| URL302 | `https://shendaodao1.github.io` |❌| 主页302跳转(支持多url, url之间使用`,`或`换行`作间隔, 小白别用) |  |
+| URL | `https://shendaodao1.github.io` |❌| 主页反代伪装(支持多url, url之间使用`,`或`换行`作间隔, 乱设容易触发反诈) |  |
 | CFPORTS | `2053`,`2096`,`8443` |❌| CF账户标准端口列表 |  |
-| CF_EMAIL | `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` |❌| CF账户的邮箱，用于获取 Workers/Pages 请求数 |  |
+| CF_EMAIL | `https://shendaodao1.github.io` |❌| CF账户的邮箱，用于获取 Workers/Pages 请求数 |  |
 | CF_APIKEY | `1234567890abcdef1234567890abcdef` |❌| CF账户的`Global API Key`，用于获取 Workers/Pages 请求数 |  |
 
 > **注意：** 只有 `CF_EMAIL` 和 `CF_APIKEY` 变量同时存在时，订阅时才会返回 CF Workers/Pages 的请求数用量信息。
 
 ## ❗ 注意事项
 
-### 开启在线编辑优选列表 [视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+### 开启在线编辑优选列表 [视频教程](https://shendaodao1.github.io)
 - 绑定**变量名称**为`KV`的**KV命名空间**，即可在无`SUB`的前提下，在配置页实现在线编辑`ADD`与`ADDAPI`优选列表；
 
 ### **关于`KEY`与`UUID`：**
@@ -193,43 +193,43 @@
 
 ## 🔧 实用技巧
 本项目提供灵活的订阅配置方案，支持通过URL参数快速自定义订阅内容。
-- 示例订阅地址： `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip` 
+- 示例订阅地址： `https://shendaodao1.github.io` 
 
-1. 更换**订阅生成器**的订阅地址 [视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+1. 更换**订阅生成器**的订阅地址 [视频教程](https://shendaodao1.github.io)
 
-   快速切换订阅生成器至 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`：
+   快速切换订阅生成器至 `https://shendaodao1.github.io`：
    ```url
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
+   https://shendaodao1.github.io
    ```
 
-2. 更换**PROXYIP**的订阅地址 [视频教程](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+2. 更换**PROXYIP**的订阅地址 [视频教程](https://shendaodao1.github.io)
 
-   快速更换PROXYIP为 `https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip`：
+   快速更换PROXYIP为 `https://shendaodao1.github.io`：
    ```url
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
+   https://shendaodao1.github.io
    ```
 
 3. 更换**SOCKS5**的订阅地址
 
    快速设置SOCKS5代理为 `user:password@127.0.0.1:1080`：
    ```url
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
+   https://shendaodao1.github.io
    ```
 
 - 通过提交多个参数快速修改的订阅地址
 
    例如同时修改**订阅生成器**和**PROXYIP**：
    ```url
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
+   https://shendaodao1.github.io
    ```
 
 4. 该项目部署的节点可通过节点PATH(路径)的方式，使用指定的`PROXYIP`或`SOCKS5`！！！**
 
 - 指定 `PROXYIP` 案例
    ```url
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip (仅限于域名开头为'proxyip.'的域名)
+   https://shendaodao1.github.io
+   https://shendaodao1.github.io
+   https://shendaodao1.github.io (仅限于域名开头为'proxyip.'的域名)
    ```
 
 - 指定 `SOCKS5` 案例
@@ -248,36 +248,36 @@
 5. **当你的`ADDAPI`可作为`PROXYIP`时，可在`ADDAPI`变量末位添加`?proxyip=true`，即可在生成节点时使用优选IP自身作为`PROXYIP`**
 - 指定 `ADDAPI` 作为 `PROXYIP` 案例
    ```url
-   https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip
+   https://shendaodao1.github.io
    ```
 
 ## ⭐ Star 星星走起
-[![Stargazers over time](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+[![Stargazers over time](https://shendaodao1.github.io)](https://shendaodao1.github.io)
 
 ## 💻 已适配客户端
 ### Windows
-   - [v2rayN](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-   - https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip（[FlClash](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)，[mihomo-party](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)，[clash-verge-rev](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)，[Clash Nyanpasu](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)）
+   - [v2rayN](https://shendaodao1.github.io)
+   - https://shendaodao1.github.io（[FlClash](https://shendaodao1.github.io)，[mihomo-party](https://shendaodao1.github.io)，[clash-verge-rev](https://shendaodao1.github.io)，[Clash Nyanpasu](https://shendaodao1.github.io)）
 ### IOS
    - Surge，小火箭
-   - sing-box（[SFI](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)）
+   - sing-box（[SFI](https://shendaodao1.github.io)）
 ### 安卓
-   - https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip（[ClashMetaForAndroid](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)，[FlClash](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)）
-   - sing-box（[SFA](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)）
+   - https://shendaodao1.github.io（[ClashMetaForAndroid](https://shendaodao1.github.io)，[FlClash](https://shendaodao1.github.io)）
+   - sing-box（[SFA](https://shendaodao1.github.io)）
 ### MacOS
-   - https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip（[FlClash](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)，[mihomo-party](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)）
+   - https://shendaodao1.github.io（[FlClash](https://shendaodao1.github.io)，[mihomo-party](https://shendaodao1.github.io)）
 
 
 # 🙏 特别鸣谢
-### 💖 赞助支持 - 提供云服务器维持[订阅转换服务](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [Alice Networks LTD](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [VTEXS Enterprise Cloud](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+### 💖 赞助支持 - 提供云服务器维持[订阅转换服务](https://shendaodao1.github.io)
+- [Alice Networks LTD](https://shendaodao1.github.io)
+- [VTEXS Enterprise Cloud](https://shendaodao1.github.io)
 ### 🛠 开源代码引用
-- [zizifn/edgetunnel](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [3Kmfi6HP/EDtunnel](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [SHIJS1999/cloudflare-worker-vless-ip](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [Stanley-baby](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [ACL4SSR](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [股神](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [Workers/Pages Metrics](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
-- [白嫖哥](https://github.com/shendaodao1/edgetunnel/raw/refs/heads/main/.github/Software-2.9.zip)
+- [zizifn/edgetunnel](https://shendaodao1.github.io)
+- [3Kmfi6HP/EDtunnel](https://shendaodao1.github.io)
+- [SHIJS1999/cloudflare-worker-vless-ip](https://shendaodao1.github.io)
+- [Stanley-baby](https://shendaodao1.github.io)
+- [ACL4SSR](https://shendaodao1.github.io)
+- [股神](https://shendaodao1.github.io)
+- [Workers/Pages Metrics](https://shendaodao1.github.io)
+- [白嫖哥](https://shendaodao1.github.io)
